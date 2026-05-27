@@ -1,72 +1,55 @@
-# Hi there, we're **chill-org** 🧊
+# Rabbio Studio
 
-> *We build calm systems for complex businesses.*
+> *Global AI Engineering Partner*
 
-![Clients](https://img.shields.io/badge/Clients-10%2B-1D9E75?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Microservices-7F77DD?style=flat-square)
-![AI/ML](https://img.shields.io/badge/AI%2FML-Integrated-BA7517?style=flat-square)
-![Blockchain](https://img.shields.io/badge/Blockchain-Web3-185FA5?style=flat-square)
-
----
-
-## 🙋 Who we are
-
-We're a startup crafting scalable, microservices-based platforms across industries — restaurants, e-commerce, bus booking, movie ticketing, and more. We've shipped for **10+ clients** and keep things lean, clean, and built to last.
+![Projects](https://img.shields.io/badge/Projects-50%2B-1E293B?style=flat-square)
+![Clients](https://img.shields.io/badge/Clients-30%2B-1E293B?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-AI--First-1E293B?style=flat-square)
+![AI/ML](https://img.shields.io/badge/AI%2FML-Integrated-1E293B?style=flat-square)
 
 ---
 
-## 🚀 What we build
+## Overview
+Rabbio Studio is a global engineering firm specializing in the development of scalable, microservices-based platforms. We provide high-performance solutions across diverse sectors, including hospitality, e-commerce, and ticketing systems. Operating from San Antonio, Texas we bridge the gap between advanced neural models and robust enterprise systems. Having successfully delivered production-ready applications for over 10 clients, we prioritize architectural integrity and lean development to ensure our systems are clean, efficient, and engineered for long-term scale.
+
+---
+
+## Services
 
 | | Service | Description |
 |---|---|---|
-| 🧩 | **Microservices Architecture** | Modular, independently deployable services built for scale and zero-downtime updates |
-| 🛍️ | **E-commerce Platforms** | Full-featured online stores with inventory, payments, and order management |
-| 🍽️ | **Restaurant Apps** | End-to-end restaurant platforms — menus, orders, reservations, and kitchen workflows |
-| 🚌 | **Bus Booking Systems** | Real-time seat selection, route management, and ticketing at scale |
-| 🎬 | **Movie Booking Platforms** | High-concurrency seat booking, show scheduling, and payment flows |
-| 🧠 | **AI/ML Integration** | Smart recommendations, demand forecasting, and intelligent automation baked in |
-| ⛓️ | **Blockchain Solutions** | Transparent supply chains, loyalty tokens, and on-chain payment integrations |
-| 📱 | **App & Web Design** | Beautiful, fast interfaces for web and mobile — designed for real-world workflows |
+| 1 | **Microservices Architecture** | Development of modular, independently deployable services optimized for horizontal scalability and high availability. |
+| 2 | **E-commerce Platforms** | Comprehensive digital commerce solutions featuring real-time inventory synchronization and secure payment processing. |
+| 3 | **Hospitality Solutions** | Management platforms for the food and beverage industry, encompassing reservations and kitchen workflow automation. |
+| 4 | **Logistics & Ticketing** | High-concurrency booking systems for transportation and entertainment, optimized for real-time seat selection. |
+| 5 | **AI & Machine Learning** | Integration of predictive analytics, recommendation engines, and automated demand forecasting. |
+| 6 | **Web3 & Distributed Ledger** | Blockchain-based solutions for supply chain transparency and decentralized payment verification. |
+| 7 | **UI/UX Engineering** | Responsive, high-performance web and mobile interfaces optimized for enterprise-level workflows and professional aesthetic quality. |
 
 ---
 
-## 📊 By the numbers
+## Technical Stack
 
-| 10+ | 4+ | ∞ |
-|:---:|:---:|:---:|
-| Happy clients | Industries served | Scale ceiling |
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | Next.js, React / React Native, Angular, Vue |
+| **Backend** | NestJS, Node.js, Express, .NET, Java, REST / GraphQL |
+| **Infrastructure** | Docker, Kubernetes, AWS, Azure, Cloud Services |
+| **Data & Web3** | PostgreSQL, Redis, Solidity, Python (ML) |
 
----
+## Collaboration
 
-## 🛠️ Tech we vibe with
-
-**Frontend**
-`Next.js` `React / React Native` `Angular` `Vue`
-
-**Backend**
-`NestJS` `Node.js` `Express` `.NET` `Java` `REST / GraphQL`
-
-**Infrastructure & Cloud**
-`Docker` `Kubernetes` `AWS` `Azure`
-
-**Data & Web3**
-`PostgreSQL` `Redis` `Solidity` `Python (ML)`
+- For technical contributions, please submit an issue or pull request via the appropriate repository.
+- For business inquiries and strategic consultations, please contact our engineering team.
 
 ---
 
-## 🌈 Get involved
+## Contact Information
 
-- Found a bug or want to contribute? **Open an issue or PR** — we're chill about it.
-- Want a scalable platform for your business? Let's talk.
+Our team specializes in building robust, intelligent systems tailored to meet modern enterprise requirements.
 
----
-
-## 📬 Reach us
-
-🚀 We eat distributed systems for breakfast — whether it's a restaurant menu, a bus seat, or a checkout cart.
-
-> **hello@chill-org.dev**
+> **Email:** office@rabbio.ai
 
 ---
 
-*Built with ☕ and microservices.*
+*Rabbio Studio*
